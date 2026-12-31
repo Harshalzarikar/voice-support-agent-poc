@@ -1,0 +1,27 @@
+# Secrets / local environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local data and build artifacts
+calls.db
+calls.db-*
+index/
+.fastembed_cache/
+*.log
+
+# Node / UI
+ui/node_modules/
+ui/dist/
+
+# Review and internal notes
+Review_files/
+METRICS_PREP.md
+
+scripts/build_poc_docx.py
