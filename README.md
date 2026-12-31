@@ -1,5 +1,11 @@
 # Voice Support Agent POC
 
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![LiveKit Agents](https://img.shields.io/badge/LiveKit-Agents-00c2d1)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 A proof-of-concept voice support agent for an online store (DemoKart), built with
 [LiveKit Agents](https://docs.livekit.io/agents/), retrieval-augmented generation (RAG)
 over store documents, and a call-monitoring dashboard with per-turn latency metrics.
