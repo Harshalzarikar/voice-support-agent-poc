@@ -1,4 +1,4 @@
-# Secrets / local environment
+# Secrets and local environment
 .env
 .env.*
 !.env.example
@@ -9,7 +9,7 @@ venv/
 __pycache__/
 *.py[cod]
 
-# Local data and build artifacts
+# Local data and generated artifacts
 calls.db
 calls.db-*
 index/
@@ -19,9 +19,3 @@ index/
 # Node / UI
 ui/node_modules/
 ui/dist/
-
-# Review and internal notes
-Review_files/
-METRICS_PREP.md
-
-scripts/build_poc_docx.py

@@ -173,6 +173,23 @@ At call close, `finish_call` aggregates the SDK values into the `calls` row:
 
 The dashboard's **LiveKit SDK / Our code** toggle switches between the two sets.
 
+## Order service contract
+
+`get_order_status` calls the `SUPABASE_EDGE_URL` endpoint with the publishable key:
+
+```
+POST {SUPABASE_EDGE_URL}
+apikey: {SUPABASE_PUBLISHABLE_KEY}
+Content-Type: application/json
+
+{ "order_id": "105" }
+
+-> 200 { "status": "Shipped" }
+```
+
+Any non-2xx response, timeout (5 s) or missing status key is handled by the agent
+as "unable to check order status right now" — the tool never raises.
+
 ## Storage
 
 Run [`supabase/schema.sql`](supabase/schema.sql) in the Supabase SQL editor to create

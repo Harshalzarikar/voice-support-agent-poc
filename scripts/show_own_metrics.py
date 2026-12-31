@@ -1,6 +1,7 @@
 """Print the own-code metrics (turns.metrics_json.own) from the database.
 
-For the meeting demo: shows exactly what our code saved.
+Prints the own-code metrics saved per assistant turn, for quick verification
+without the dashboard.
 
 Usage (from the project root):
     python scripts/show_own_metrics.py          # last 5 calls
